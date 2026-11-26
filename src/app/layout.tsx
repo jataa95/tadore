@@ -5,6 +5,7 @@ import { Footer } from "@/components/footer";
 import { Preloader } from "@/components/preloader";
 import { site } from "@/lib/site";
 import "./globals.css";
+import OjdznCredit from "../components/OjdznCredit";
 
 const italiana = Italiana({
   variable: "--font-italiana",
@@ -34,6 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <OjdznCredit from="tadore" />
       </body>
     </html>
   );
